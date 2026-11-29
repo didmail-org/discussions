@@ -38,8 +38,8 @@ An ongoing integration question:
 | [protocol](https://github.com/didmail-org/protocol) | Protocol SDK, specifications, schemas and compatibility fixtures |
 | [server](https://github.com/didmail-org/server) | Server, ARC integration, Cloudflare Workers and server UI |
 | [extension](https://github.com/didmail-org/extension) | Browser extension |
-| [mobile](https://github.com/didmail-org/mobile) | React Native client |
-| [desktop](https://github.com/didmail-org/desktop) | Flutter client and its supported targets |
+| [mobile](https://github.com/didmail-org/mobile) | Legacy React Native client (migration source) |
+| [client](https://github.com/didmail-org/client) | Flutter client for desktop, iOS and Android |
 | [didmail-org.github.io](https://github.com/didmail-org/didmail-org.github.io) | Public website |
 
 This repository contains forum guidance and category forms. Application code and
